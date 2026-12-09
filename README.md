@@ -1,20 +1,34 @@
-# Claude Skills — Ecossistema Jarvis - Hermes, Claw
+# 🤖 Claude Skills · Ecossistema Jarvis, Hermes e Claw — hub de skills, agentes e MCP servers para IA agentiva
 
-### Infraestrutura modular e em evolução contínua para desenvolvimento com IA agentiva
+### Claude Code · Codex · OpenCode · MCP · n8n · Git submodules · AIOX · Graphify · Obsidian · IA local
 
-## Status Atual
+![tipo](https://img.shields.io/badge/tipo-hub%20de%20P%26D-2a78d6) ![subm%C3%B3dulos](https://img.shields.io/badge/subm%C3%B3dulos-46%20entradas-2a78d6) ![licen%C3%A7a](https://img.shields.io/badge/licen%C3%A7a-composite-4a5563)
+
+## Status
 
 🔵 **Pesquisa / P&D — Ecossistema ativo e em evolução contínua**
 
-O **Claude Skills — Ecossistema Jarvis** é uma infraestrutura experimental para desenvolvimento assistido por IA, reunindo **skills, agentes, MCP servers, memória, contexto, ferramentas, workflows e automação** em uma arquitetura modular baseada em Git e submódulos.
-
-Atualmente, o ecossistema integra **45 repositórios**, organizados como componentes reutilizáveis para desenvolvimento com IA agentiva. Esse número não representa um estado final: novos frameworks, ferramentas, agentes, runtimes, MCP servers e capacidades são continuamente estudados, avaliados e incorporados conforme novas necessidades e experimentos surgem. :contentReference[oaicite:0]{index=0}
-
-O princípio central do projeto é construir uma **infraestrutura própria e independente de fornecedor**, capaz de integrar diferentes agentes e runtimes — incluindo **Claude, Codex, OpenCode, OpenClaw, Hermes e agentes próprios** — sem depender rigidamente de uma única empresa, modelo ou plataforma. :contentReference[oaicite:1]{index=1}
+Hub de submódulos Git: os componentes de terceiros são integrados e estudados aqui; o estado de cada frente está em [Estado Atual](#-estado-atual) e a lista de submódulos em [Submódulos](#-submódulos).
 
 ---
 
-# Objetivo
+### Infraestrutura modular e em evolução contínua para desenvolvimento com IA agentiva
+
+---
+
+## Descrição / Contexto
+
+Infraestrutura modular e em evolução contínua para desenvolvimento com IA agentiva.
+
+O **Claude Skills — Ecossistema Jarvis** é uma infraestrutura experimental para desenvolvimento assistido por IA, reunindo **skills, agentes, MCP servers, memória, contexto, ferramentas, workflows e automação** em uma arquitetura modular baseada em Git e submódulos.
+
+Atualmente, o ecossistema integra **45 repositórios**, organizados como componentes reutilizáveis para desenvolvimento com IA agentiva. Esse número não representa um estado final: novos frameworks, ferramentas, agentes, runtimes, MCP servers e capacidades são continuamente estudados, avaliados e incorporados conforme novas necessidades e experimentos surgem.
+
+O princípio central do projeto é construir uma **infraestrutura própria e independente de fornecedor**, capaz de integrar diferentes agentes e runtimes — incluindo **Claude, Codex, OpenCode, OpenClaw, Hermes e agentes próprios** — sem depender rigidamente de uma única empresa, modelo ou plataforma.
+
+---
+
+## 🎯 Objetivo
 
 A proposta do ecossistema é construir uma camada própria e reutilizável para **Agentic AI**, capaz de organizar:
 
@@ -34,11 +48,11 @@ Execution
 Observability / Knowledge
 ```
 
-A infraestrutura já reúne **skills, agentes, MCP servers, memória persistente, Graphify, ferramentas de planejamento, engenharia de software, automação, marketing, design e pesquisa**. :contentReference[oaicite:2]{index=2}
+A infraestrutura já reúne **skills, agentes, MCP servers, memória persistente, Graphify, ferramentas de planejamento, engenharia de software, automação, marketing, design e pesquisa**.
 
 ---
 
-# Pesquisa e Desenvolvimento Contínuos
+## 🔬 Linha de Pesquisa — Pesquisa e Desenvolvimento Contínuos
 
 Este projeto é tratado como um **laboratório vivo de Agentic AI**.
 
@@ -59,7 +73,7 @@ O objetivo não é simplesmente reunir ferramentas, mas estudar como essas ferra
 
 ---
 
-# Runtimes e Agentes em Estudo
+## Runtimes e Agentes em Estudo
 
 A infraestrutura é projetada para experimentar diferentes ambientes de IA:
 
@@ -86,15 +100,15 @@ A proposta é permitir que cada runtime possa contribuir com suas próprias capa
 - Orchestration;
 - Execution.
 
-Essa abordagem já faz parte da arquitetura atual do ecossistema. :contentReference[oaicite:3]{index=3}
+Essa abordagem já faz parte da arquitetura atual do ecossistema.
 
 ---
 
-# Infraestrutura Local, VPS e Edge AI
+## Infraestrutura Local, VPS e Edge AI
 
 Uma das linhas atuais de P&D é estudar diferentes formas de execução da infraestrutura agentiva.
 
-### Ambientes pesquisados
+#### Ambientes pesquisados
 
 - **Windows local**;
 - **VPS / servidores remotos**;
@@ -125,7 +139,7 @@ dependendo do tipo de tarefa, custo, privacidade, latência e capacidade computa
 
 ---
 
-# OpenClaw e Hermes
+## OpenClaw e Hermes
 
 O ecossistema está estudando especialmente a integração de runtimes como **OpenClaw e Hermes**, inclusive em diferentes ambientes de execução.
 
@@ -143,7 +157,7 @@ O objetivo é avaliar como diferentes runtimes podem atuar dentro de uma arquite
 
 ---
 
-# Mac Mini como Nó de Automação
+## Mac Mini como Nó de Automação
 
 Outra linha de pesquisa é a utilização de um **Mac Mini como nó dedicado de automação e execução de IA**.
 
@@ -167,7 +181,7 @@ O estudo considera o Mac Mini como uma possível **camada de execução dedicada
 
 ---
 
-# IA Local e Modelos Nativos
+## IA Local e Modelos Nativos
 
 Uma das linhas centrais da P&D é reduzir a dependência de serviços externos sempre que fizer sentido.
 
@@ -192,7 +206,7 @@ Objetivos:
 
 ---
 
-# Arquitetura Híbrida
+## 🏗️ Arquitetura Híbrida
 
 A visão de execução é híbrida:
 
@@ -219,7 +233,7 @@ Cada ambiente pode assumir responsabilidades diferentes, enquanto o núcleo mant
 
 ---
 
-# Automação de Sistemas
+## Automação de Sistemas
 
 Uma das metas da pesquisa é transformar a infraestrutura em uma **camada central de automação**, capaz de coordenar:
 
@@ -249,7 +263,7 @@ Autonomous System
 
 ---
 
-# Integração com n8n
+## Integração com n8n
 
 O **n8n** faz parte da camada de automação do ecossistema e é utilizado para conectar agentes e workflows a diferentes serviços.
 
@@ -269,11 +283,11 @@ Execution
 
 O n8n atua como camada visual de execução e integração, enquanto a camada agentiva pode decidir o que deve ser executado.
 
-O ecossistema já possui inclusive integração experimental relacionada a `n8n-mcp` para conexão entre agentes e workflows. :contentReference[oaicite:4]{index=4}
+O ecossistema já possui inclusive integração experimental relacionada a `n8n-mcp` para conexão entre agentes e workflows.
 
 ---
 
-# Integração de Projetos
+## Integração de Projetos
 
 Uma das principais metas é utilizar esta infraestrutura como uma camada de conexão entre os diferentes projetos desenvolvidos no ecossistema.
 
@@ -300,7 +314,7 @@ Assim, os projetos deixam de ser apenas repositórios independentes e passam a f
 
 ---
 
-# Memória Persistente
+## Memória Persistente
 
 O sistema possui uma camada de memória persistente para manter:
 
@@ -330,11 +344,11 @@ Supabase
 Obsidian
 ```
 
-Essa camada permite transportar contexto entre sessões e projetos. :contentReference[oaicite:5]{index=5}
+Essa camada permite transportar contexto entre sessões e projetos.
 
 ---
 
-# Graphify e Context Engineering
+## Graphify e Context Engineering
 
 O **Graphify** adiciona uma camada de conhecimento estrutural baseada em:
 
@@ -357,11 +371,11 @@ Relevant Context
 Agent
 ```
 
-O ecossistema registra uma redução de **71,5× no volume de tokens consultados por sessão** no cenário descrito pela implementação. :contentReference[oaicite:6]{index=6}
+O ecossistema registra uma redução de **71,5× no volume de tokens consultados por sessão** no cenário descrito pela implementação.
 
 ---
 
-# Orquestração de Agentes
+## Orquestração de Agentes
 
 O ambiente atual possui **10 agentes AIOX especializados**:
 
@@ -386,11 +400,11 @@ Esses agentes participam de etapas como:
 - Arquitetura;
 - Documentação;
 - Deploy;
-- Manutenção. :contentReference[oaicite:7]{index=7}
+- Manutenção.
 
 ---
 
-# MCP e Tooling
+## MCP e Tooling
 
 A camada de MCP é utilizada para conectar agentes a ferramentas externas.
 
@@ -398,13 +412,13 @@ Atualmente, o ecossistema possui **3 MCP servers principais**, incluindo:
 
 - GitNexus;
 - OmniRoute;
-- Obsidian Master Kit. :contentReference[oaicite:8]{index=8}
+- Obsidian Master Kit.
 
 A ideia é ampliar progressivamente essa camada para permitir que agentes possam descobrir e utilizar diferentes ferramentas de maneira coordenada.
 
 ---
 
-# Skills Discovery
+## Skills Discovery
 
 Uma das características do ecossistema é tratar descoberta de capacidades como parte do próprio processo de desenvolvimento.
 
@@ -424,11 +438,78 @@ Caso uma capacidade não exista:
 /skill-forge "nova capacidade"
 ```
 
-A abordagem permite construir e ampliar continuamente o conjunto de competências disponíveis para os agentes. :contentReference[oaicite:9]{index=9}
+A abordagem permite construir e ampliar continuamente o conjunto de competências disponíveis para os agentes.
 
 ---
 
-# Estado Atual
+## 🧩 Submódulos
+
+O hub agrega os componentes abaixo como **submódulos Git** (lista gerada a partir de [`.gitmodules`](.gitmodules); descrições e uso de cada um estão em [`MASTER-INDEX.md`](MASTER-INDEX.md)). Algumas entradas apontam para o mesmo upstream em caminhos diferentes.
+
+| Caminho | Upstream | Estado |
+|---|---|---|
+| `n8n-mcp/` | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | submódulo de terceiro, fixado por commit |
+| `aiox-core/` | [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core) | submódulo de terceiro, fixado por commit |
+| `agent-skills-context-eng/` | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | submódulo de terceiro, fixado por commit |
+| `agent-skills-context-engineering/` | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | submódulo de terceiro, fixado por commit |
+| `agent-skills-for-context-engineering/` | [muratcankoylan/agent-skills-for-context-engineering](https://github.com/muratcankoylan/agent-skills-for-context-engineering) | submódulo de terceiro, fixado por commit |
+| `ai-marketing-claude/` | [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | submódulo de terceiro, fixado por commit |
+| `aios-core/` | [SynkraAI/aios-core](https://github.com/SynkraAI/aios-core) | submódulo de terceiro, fixado por commit |
+| `ai-sales-team-claude/` | [zubair-trabzada/ai-sales-team-claude](https://github.com/zubair-trabzada/ai-sales-team-claude) | submódulo de terceiro, fixado por commit |
+| `anthropics-skills/` | [anthropics/skills](https://github.com/anthropics/skills) | submódulo de terceiro, fixado por commit |
+| `antigravity-awesome-skills/` | [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | submódulo de terceiro, fixado por commit |
+| `antigravity-kit/` | [vudovn/antigravity-kit](https://github.com/vudovn/antigravity-kit) | submódulo de terceiro, fixado por commit |
+| `awesome-agent-skills/` | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | submódulo de terceiro, fixado por commit |
+| `awesome-claude-code/` | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | submódulo de terceiro, fixado por commit |
+| `awesome-claude-skills/` | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | submódulo de terceiro, fixado por commit |
+| `claude-code-templates/` | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | submódulo de terceiro, fixado por commit |
+| `claude-mem/` | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | submódulo de terceiro, fixado por commit |
+| `claude-skills/` | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | submódulo de terceiro, fixado por commit |
+| `context7/` | [upstash/context7](https://github.com/upstash/context7) | submódulo de terceiro, fixado por commit |
+| `context-mode/` | [mksglu/context-mode](https://github.com/mksglu/context-mode) | submódulo de terceiro, fixado por commit |
+| `everything-claude-code/` | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | submódulo de terceiro, fixado por commit |
+| `firecrawl-claude-plugin/` | [firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) | submódulo de terceiro, fixado por commit |
+| `get-shit-done/` | [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | submódulo de terceiro, fixado por commit |
+| `GitNexus/` | [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) | submódulo de terceiro, fixado por commit |
+| `goviralbro/` | [charlesdove977/goviralbro](https://github.com/charlesdove977/goviralbro) | submódulo de terceiro, fixado por commit |
+| `graphify/` | [safishamsi/graphify](https://github.com/safishamsi/graphify) | submódulo de terceiro, fixado por commit |
+| `higgsfield-seedance2-jineng/` | [beshuaxian/higgsfield-seedance2-jineng](https://github.com/beshuaxian/higgsfield-seedance2-jineng) | submódulo de terceiro, fixado por commit |
+| `marketingskills/` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | submódulo de terceiro, fixado por commit |
+| `massgen/` | [massgen/massgen](https://github.com/massgen/massgen) | submódulo de terceiro, fixado por commit |
+| `MiroFish/` | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | submódulo de terceiro, fixado por commit |
+| `notebooklm-skill/` | [PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) | submódulo de terceiro, fixado por commit |
+| `obsidian-master-kit/` | [melgarafael/obsidian-master-kit](https://github.com/melgarafael/obsidian-master-kit) | submódulo de terceiro, fixado por commit |
+| `obsidian-skills/` | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | submódulo de terceiro, fixado por commit |
+| `OmniRoute/` | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | submódulo de terceiro, fixado por commit |
+| `OpenSpec/` | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | submódulo de terceiro, fixado por commit |
+| `pixel-agents/` | [pablodelucca/pixel-agents](https://github.com/pablodelucca/pixel-agents) | submódulo de terceiro, fixado por commit |
+| `planning-with-files/` | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | submódulo de terceiro, fixado por commit |
+| `ralph-claude-code/` | [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code) | submódulo de terceiro, fixado por commit |
+| `remotion/` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | submódulo de terceiro, fixado por commit |
+| `rtk/` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | submódulo de terceiro, fixado por commit |
+| `skills/` | [trailofbits/skills](https://github.com/trailofbits/skills) | submódulo de terceiro, fixado por commit |
+| `skyreels-v2/` | [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | submódulo de terceiro, fixado por commit |
+| `superpowers/` | [obra/superpowers](https://github.com/obra/superpowers) | submódulo de terceiro, fixado por commit |
+| `superpowers-marketplace/` | [obra/superpowers-marketplace](https://github.com/obra/superpowers-marketplace) | submódulo de terceiro, fixado por commit |
+| `trailofbits-skills/` | [trailofbits/skills](https://github.com/trailofbits/skills) | submódulo de terceiro, fixado por commit |
+| `ui-ux-pro-max-skill/` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | submódulo de terceiro, fixado por commit |
+| `xquads-squads/` | [ohmyjahh/xquads-squads](https://github.com/ohmyjahh/xquads-squads) | submódulo de terceiro, fixado por commit |
+
+---
+
+## 🛠️ Tecnologias
+
+**Agentes e runtimes:** Claude Code · Codex · OpenCode · OpenClaw e Hermes (em estudo) · agentes AIOX.
+
+**Ferramentas e protocolos:** MCP (GitNexus, OmniRoute, Obsidian Master Kit) · n8n (via `n8n-mcp`) · Graphify · claude-mem · context-mode · rtk.
+
+**Organização:** Git e submódulos · skills em Markdown (`SKILL.md`) · Obsidian.
+
+**Infraestrutura em estudo:** Windows, VPS, Mac Mini como nó de automação, IA local e modelos nativos.
+
+---
+
+## 📊 Estado Atual
 
 | Componente | Estado |
 |---|---|
@@ -449,7 +530,29 @@ A abordagem permite construir e ampliar continuamente o conjunto de competência
 
 ---
 
-# Fluxo de Evolução
+## 🚀 O que este projeto demonstra
+
+- Engenharia de infraestrutura para IA agentiva;
+- Orquestração de múltiplos agentes;
+- Provider-agnostic architecture;
+- Context Engineering;
+- Memory Systems;
+- Knowledge Graphs;
+- MCP;
+- Tool Integration;
+- Workflow Orchestration;
+- Automação;
+- IA local;
+- Infraestrutura VPS;
+- Edge / Local AI;
+- Integração de runtimes;
+- Desenvolvimento assistido por IA;
+- Organização de ecossistemas Git;
+- Pesquisa aplicada em Agentic AI.
+
+---
+
+## 🔭 Visão de Longo Prazo — Fluxo de Evolução
 
 ```text
 45 Repos Atuais
@@ -479,7 +582,7 @@ Repetição contínua
 
 ---
 
-# Roadmap de P&D
+## 🗺️ Roadmap de P&D
 
 A pesquisa atual está concentrada em:
 
@@ -506,29 +609,26 @@ A direção é evoluir de um conjunto de ferramentas integradas para uma **infra
 
 ---
 
-# O que este projeto demonstra
+## 📚 Documentação
 
-- Engenharia de infraestrutura para IA agentiva;
-- Orquestração de múltiplos agentes;
-- Provider-agnostic architecture;
-- Context Engineering;
-- Memory Systems;
-- Knowledge Graphs;
-- MCP;
-- Tool Integration;
-- Workflow Orchestration;
-- Automação;
-- IA local;
-- Infraestrutura VPS;
-- Edge / Local AI;
-- Integração de runtimes;
-- Desenvolvimento assistido por IA;
-- Organização de ecossistemas Git;
-- Pesquisa aplicada em Agentic AI.
+| Documento | Conteúdo |
+|---|---|
+| [`MASTER-INDEX.md`](MASTER-INDEX.md) | Lista dos repositórios com descrições, URLs e uso de cada submódulo |
+| [`SKILLS-REFERENCE.md`](SKILLS-REFERENCE.md) | Índice das skills disponíveis |
+| [`MCP-SERVERS.md`](MCP-SERVERS.md) | Guia dos MCP servers integrados |
+| [`INSTALLATION.md`](INSTALLATION.md) | Passo a passo para clonar, instalar e usar o ecossistema |
 
 ---
 
-# Status Final
+## ⚠️ Limitações
+
+- Os componentes em `🔬 Em estudo` (OpenClaw, Hermes, VPS, Mac Mini, IA local) ainda não estão integrados.
+- Os submódulos são projetos de terceiros, fixados por commit; este repositório não os atualiza automaticamente.
+- As contagens (repositórios, skills, agentes, MCP servers) refletem o estado documentado em `MASTER-INDEX.md` e `SKILLS-REFERENCE.md`, não uma medição contínua.
+
+---
+
+## Status
 
 🔵 **Pesquisa / P&D — Ecossistema ativo e em evolução contínua**
 
@@ -572,22 +672,23 @@ Projects
 
 O objetivo é construir uma infraestrutura em que **novos agentes, novos runtimes, novos dispositivos e novas ferramentas possam ser incorporados continuamente**, permitindo que a capacidade total do ecossistema cresça sem ficar presa a uma única plataforma.
 
-Este projeto é tratado como um **laboratório vivo de Pesquisa e Desenvolvimento**, no qual a arquitetura é constantemente testada, melhorada, conectada e reorganizada conforme novas tecnologias e necessidades aparecem. :contentReference[oaicite:10]{index=10}
+Este projeto é tratado como um **laboratório vivo de Pesquisa e Desenvolvimento**, no qual a arquitetura é constantemente testada, melhorada, conectada e reorganizada conforme novas tecnologias e necessidades aparecem.
 
 ---
 
-# Licença
-
-**Composite repository**
-
-Cada submódulo mantém sua própria licença e seus próprios termos de uso.
-
----
-
-# Autor
+## 🤖 Autor
 
 **Yuri Fernando Dubbern**
 
-AI/ML Engineer · Agentic AI · Generative AI · Intelligent Automation · AI Infrastructure · Research & Development
+Engenharia Elétrica · Ciência da Computação · Inteligência Artificial ·
+Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
 
 [LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
+
+---
+
+## Licença
+
+Sem licença definida no repositório; todos os direitos reservados ao autor.
+
+**Composite repository:** cada submódulo mantém sua própria licença e seus próprios termos de uso.
