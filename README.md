@@ -689,6 +689,4 @@ Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
 
 ## Licença
 
-Sem licença definida no repositório; todos os direitos reservados ao autor.
-
-**Composite repository:** cada submódulo mantém sua própria licença e seus próprios termos de uso.
+MIT — ver [LICENSE](LICENSE). Vale para o conteúdo próprio; cada submódulo mantém a licença do repositório de origem.
