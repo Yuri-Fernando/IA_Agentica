@@ -32,20 +32,10 @@ O princípio central do projeto é construir uma **infraestrutura própria e ind
 
 A proposta do ecossistema é construir uma camada própria e reutilizável para **Agentic AI**, capaz de organizar:
 
-```text
-Agent
-   ↓
-Orchestration
-   ↓
-Skills / Tools
-   ↓
-Memory / Context
-   ↓
-MCP / APIs
-   ↓
-Execution
-   ↓
-Observability / Knowledge
+```mermaid
+flowchart TB
+    a["Agent"] --> o["Orchestration"] --> s["Skills / Tools"] --> m["Memory / Context"]
+    m --> mcp["MCP / APIs"] --> ex["Execution"] --> ob["Observability / Knowledge"]
 ```
 
 A infraestrutura já reúne **skills, agentes, MCP servers, memória persistente, Graphify, ferramentas de planejamento, engenharia de software, automação, marketing, design e pesquisa**.
@@ -77,16 +67,18 @@ O objetivo não é simplesmente reunir ferramentas, mas estudar como essas ferra
 
 A infraestrutura é projetada para experimentar diferentes ambientes de IA:
 
-```text
-Claude
-Codex
-OpenCode
-OpenClaw
-Hermes
-Agentes Próprios
-Jarvis / Arquiteturas Proprietárias
-        ↓
-Agentic AI Infrastructure
+```mermaid
+flowchart LR
+    subgraph rt["Runtimes e agentes"]
+        r1["Claude"]
+        r2["Codex"]
+        r3["OpenCode"]
+        r4["OpenClaw"]
+        r5["Hermes"]
+        r6["Agentes Próprios"]
+        r7["Jarvis / Arquiteturas Proprietárias"]
+    end
+    rt --> inf["Agentic AI Infrastructure"]
 ```
 
 A proposta é permitir que cada runtime possa contribuir com suas próprias capacidades, mantendo uma camada comum de:
@@ -163,16 +155,9 @@ Outra linha de pesquisa é a utilização de um **Mac Mini como nó dedicado de 
 
 A ideia é explorar uma arquitetura na qual o Mac Mini possa atuar como um componente especializado para:
 
-```text
-JARVIS / Orchestrator
-        ↓
-Mac Mini
-        ↓
-IA Local / Native Apps
-        ↓
-Automations
-        ↓
-External Systems
+```mermaid
+flowchart LR
+    j["JARVIS / Orchestrator"] --> mm["Mac Mini"] --> la["IA Local / Native Apps"] --> au["Automations"] --> es["External Systems"]
 ```
 
 Essa abordagem pode permitir executar aplicações e capacidades específicas de forma local, mantendo o restante da infraestrutura distribuído.
@@ -210,23 +195,16 @@ Objetivos:
 
 A visão de execução é híbrida:
 
-```text
-                    JARVIS / Core
-                          │
-          ┌───────────────┼────────────────┐
-          │               │                │
-          ▼               ▼                ▼
-       Windows           VPS            Mac Mini
-          │               │                │
-          ▼               ▼                ▼
-     Local AI         Services        Native AI
-          │               │                │
-          └───────────────┼────────────────┘
-                          ▼
-                    Orchestration
-                          │
-                          ▼
-                  External Systems
+```mermaid
+flowchart TB
+    core["JARVIS / Core"]
+    core --> win["Windows"] --> lai["Local AI"]
+    core --> vps["VPS"] --> svc["Services"]
+    core --> mac["Mac Mini"] --> nai["Native AI"]
+    lai --> orq["Orchestration"]
+    svc --> orq
+    nai --> orq
+    orq --> ext["External Systems"]
 ```
 
 Cada ambiente pode assumir responsabilidades diferentes, enquanto o núcleo mantém a coordenação.
@@ -249,16 +227,9 @@ Uma das metas da pesquisa é transformar a infraestrutura em uma **camada centra
 
 O sistema busca evoluir de:
 
-```text
-Automation
-   ↓
-Workflow
-   ↓
-Agent
-   ↓
-Orchestrated Agent
-   ↓
-Autonomous System
+```mermaid
+flowchart LR
+    a1["Automation"] --> a2["Workflow"] --> a3["Agent"] --> a4["Orchestrated Agent"] --> a5["Autonomous System"]
 ```
 
 ---
@@ -269,16 +240,9 @@ O **n8n** faz parte da camada de automação do ecossistema e é utilizado para 
 
 A arquitetura permite:
 
-```text
-Agent
-   ↓
-n8n
-   ↓
-Workflow
-   ↓
-API / CRM / Database / Service
-   ↓
-Execution
+```mermaid
+flowchart LR
+    ag["Agent"] --> n8["n8n"] --> wf["Workflow"] --> api["API / CRM / Database / Service"] --> ex["Execution"]
 ```
 
 O n8n atua como camada visual de execução e integração, enquanto a camada agentiva pode decidir o que deve ser executado.
@@ -293,21 +257,17 @@ Uma das principais metas é utilizar esta infraestrutura como uma camada de cone
 
 A visão é:
 
-```text
-Projeto A
-Projeto B
-Projeto C
-Projeto D
-Projeto SaaS
-Projeto de Pesquisa
-      ↓
-   Context Layer
-      ↓
-   Agent Layer
-      ↓
-   Orchestration
-      ↓
-      JARVIS
+```mermaid
+flowchart TB
+    subgraph proj["Projetos"]
+        pa["Projeto A"]
+        pb["Projeto B"]
+        pc["Projeto C"]
+        pd["Projeto D"]
+        ps["Projeto SaaS"]
+        pr["Projeto de Pesquisa"]
+    end
+    proj --> cl["Context Layer"] --> al["Agent Layer"] --> orq["Orchestration"] --> jv["JARVIS"]
 ```
 
 Assim, os projetos deixam de ser apenas repositórios independentes e passam a funcionar como **componentes de um ecossistema maior de IA e automação**.
@@ -359,16 +319,9 @@ O **Graphify** adiciona uma camada de conhecimento estrutural baseada em:
 
 Fluxo:
 
-```text
-Codebase
-   ↓
-AST + Semantic Analysis
-   ↓
-Knowledge Graph
-   ↓
-Relevant Context
-   ↓
-Agent
+```mermaid
+flowchart LR
+    cb["Codebase"] --> ast["AST + Semantic Analysis"] --> kg["Knowledge Graph"] --> rc["Relevant Context"] --> ag["Agent"]
 ```
 
 O ecossistema registra uma redução de **71,5× no volume de tokens consultados por sessão** no cenário descrito pela implementação.
@@ -422,14 +375,9 @@ A ideia é ampliar progressivamente essa camada para permitir que agentes possam
 
 Uma das características do ecossistema é tratar descoberta de capacidades como parte do próprio processo de desenvolvimento.
 
-```text
-/find-skills "tarefa"
-        ↓
-Discovery
-        ↓
-Seleção de Skill
-        ↓
-Execução
+```mermaid
+flowchart LR
+    fs["/find-skills tarefa"] --> d["Discovery"] --> s["Seleção de skill"] --> e["Execução"]
 ```
 
 Caso uma capacidade não exista:
@@ -554,28 +502,12 @@ O hub agrega os componentes abaixo como **submódulos Git** (lista gerada a part
 
 ## 🔭 Visão de Longo Prazo — Fluxo de Evolução
 
-```text
-45 Repos Atuais
-      ↓
-Avaliação de novas ferramentas
-      ↓
-Teste de novos runtimes
-      ↓
-OpenClaw / Hermes / Outros
-      ↓
-IA Local / Native AI
-      ↓
-Windows / VPS / Mac Mini
-      ↓
-Novas integrações
-      ↓
-Orquestração
-      ↓
-Automação
-      ↓
-Novo estado do ecossistema
-      ↓
-Repetição contínua
+```mermaid
+flowchart TB
+    e1["45 repos atuais"] --> e2["Avaliação de novas ferramentas"] --> e3["Teste de novos runtimes"]
+    e3 --> e4["OpenClaw / Hermes / Outros"] --> e5["IA Local / Native AI"] --> e6["Windows / VPS / Mac Mini"]
+    e6 --> e7["Novas integrações"] --> e8["Orquestração"] --> e9["Automação"]
+    e9 --> e10["Novo estado do ecossistema"] --> e11["Repetição contínua"]
 ```
 
 > **O ecossistema não possui um estado final fixo. Cada novo runtime, ferramenta, agente ou ambiente pode se tornar um novo componente da infraestrutura.**
@@ -636,38 +568,16 @@ O **Claude Skills — Ecossistema Jarvis** permanece em estudo e desenvolvimento
 
 A infraestrutura atual é apenas o estado presente de uma arquitetura que continua sendo ampliada para conectar:
 
-```text
-Agents
-+
-Skills
-+
-MCP
-+
-Memory
-+
-Context
-+
-Graph
-+
-n8n
-+
-OpenClaw
-+
-Hermes
-+
-VPS
-+
-Windows
-+
-Mac Mini
-+
-Local AI
-+
-Native AI
-+
-Projects
-        ↓
-   JARVIS ECOSYSTEM
+```mermaid
+flowchart TB
+    subgraph comp["Componentes"]
+        c1["Agents · Skills · MCP"]
+        c2["Memory · Context · Graph"]
+        c3["n8n · OpenClaw · Hermes"]
+        c4["VPS · Windows · Mac Mini"]
+        c5["Local AI · Native AI · Projects"]
+    end
+    comp --> eco["JARVIS ECOSYSTEM"]
 ```
 
 O objetivo é construir uma infraestrutura em que **novos agentes, novos runtimes, novos dispositivos e novas ferramentas possam ser incorporados continuamente**, permitindo que a capacidade total do ecossistema cresça sem ficar presa a uma única plataforma.
