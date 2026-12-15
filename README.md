@@ -288,12 +288,9 @@ O sistema possui uma camada de memória persistente para manter:
 
 A arquitetura atual utiliza diferentes camadas de persistência:
 
-```text
-File Layer
-   ↓
-Vault Layer
-   ↓
-Cloud Layer
+```mermaid
+flowchart LR
+    F["File Layer"] --> V["Vault Layer"] --> C["Cloud Layer"]
 ```
 
 com componentes como:
