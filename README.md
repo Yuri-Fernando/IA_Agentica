@@ -77,15 +77,11 @@ O objetivo não é simplesmente reunir ferramentas, mas estudar como essas ferra
 A infraestrutura é projetada para experimentar diferentes ambientes de IA:
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph rt["Runtimes e agentes"]
-        r1["Claude"]
-        r2["Codex"]
-        r3["OpenCode"]
-        r4["OpenClaw"]
-        r5["Hermes"]
-        r6["Agentes Próprios"]
-        r7["Jarvis / Arquiteturas Proprietárias"]
+        direction LR
+        r1["Claude"] ~~~ r2["Codex"] ~~~ r3["OpenCode"] ~~~ r4["OpenClaw"]
+        r5["Hermes"] ~~~ r6["Agentes Próprios"] ~~~ r7["Jarvis / Arquiteturas<br/>Proprietárias"]
     end
     rt --> inf["Agentic AI Infrastructure"]
 ```
@@ -270,12 +266,8 @@ A visão é:
 flowchart TB
     subgraph proj["Projetos"]
         direction LR
-        pa["Projeto A"]
-        pb["Projeto B"]
-        pc["Projeto C"]
-        pd["Projeto D"]
-        ps["Projeto SaaS"]
-        pr["Projeto de Pesquisa"]
+        pa["Projeto A"] ~~~ pb["Projeto B"] ~~~ pc["Projeto C"]
+        pd["Projeto D"] ~~~ ps["Projeto SaaS"] ~~~ pr["Projeto de Pesquisa"]
     end
     proj --> cl["Context Layer"] --> al["Agent Layer"] --> orq["Orchestration"] --> jv["JARVIS"]
 ```
@@ -592,11 +584,8 @@ A infraestrutura atual é apenas o estado presente de uma arquitetura que contin
 flowchart TB
     subgraph comp["Componentes"]
         direction LR
-        c1["Agents · Skills · MCP"]
-        c2["Memory · Context · Graph"]
-        c3["n8n · OpenClaw · Hermes"]
-        c4["VPS · Windows · Mac Mini"]
-        c5["Local AI · Native AI · Projects"]
+        c1["Agents · Skills · MCP"] ~~~ c2["Memory · Context · Graph"] ~~~ c3["n8n · OpenClaw · Hermes"]
+        c4["VPS · Windows · Mac Mini"] ~~~ c5["Local AI · Native AI · Projects"]
     end
     comp --> eco["JARVIS ECOSYSTEM"]
 ```
