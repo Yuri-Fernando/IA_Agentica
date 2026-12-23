@@ -34,8 +34,17 @@ A proposta do ecossistema é construir uma camada própria e reutilizável para 
 
 ```mermaid
 flowchart TB
-    a["Agent"] --> o["Orchestration"] --> s["Skills / Tools"] --> m["Memory / Context"]
-    m --> mcp["MCP / APIs"] --> ex["Execution"] --> ob["Observability / Knowledge"]
+    subgraph R1[" "]
+        direction LR
+        a["Agent"] --> o["Orchestration"] --> s["Skills / Tools"] --> m["Memory / Context"]
+    end
+    subgraph R2[" "]
+        direction LR
+        mcp["MCP / APIs"] --> ex["Execution"] --> ob["Observability / Knowledge"]
+    end
+    R1 --> R2
+    style R1 fill:none,stroke:none
+    style R2 fill:none,stroke:none
 ```
 
 A infraestrutura já reúne **skills, agentes, MCP servers, memória persistente, Graphify, ferramentas de planejamento, engenharia de software, automação, marketing, design e pesquisa**.
@@ -196,7 +205,7 @@ Objetivos:
 A visão de execução é híbrida:
 
 ```mermaid
-flowchart TB
+flowchart LR
     core["JARVIS / Core"]
     core --> win["Windows"] --> lai["Local AI"]
     core --> vps["VPS"] --> svc["Services"]
@@ -260,6 +269,7 @@ A visão é:
 ```mermaid
 flowchart TB
     subgraph proj["Projetos"]
+        direction LR
         pa["Projeto A"]
         pb["Projeto B"]
         pc["Projeto C"]
@@ -501,10 +511,23 @@ O hub agrega os componentes abaixo como **submódulos Git** (lista gerada a part
 
 ```mermaid
 flowchart TB
-    e1["45 repos atuais"] --> e2["Avaliação de novas ferramentas"] --> e3["Teste de novos runtimes"]
-    e3 --> e4["OpenClaw / Hermes / Outros"] --> e5["IA Local / Native AI"] --> e6["Windows / VPS / Mac Mini"]
-    e6 --> e7["Novas integrações"] --> e8["Orquestração"] --> e9["Automação"]
-    e9 --> e10["Novo estado do ecossistema"] --> e11["Repetição contínua"]
+    subgraph R1[" "]
+        direction LR
+        e1["45 repos atuais"] --> e2["Avaliação de novas ferramentas"] --> e3["Teste de novos runtimes"] --> e4["OpenClaw / Hermes / Outros"]
+    end
+    subgraph R2[" "]
+        direction LR
+        e5["IA Local / Native AI"] --> e6["Windows / VPS / Mac Mini"] --> e7["Novas integrações"] --> e8["Orquestração"]
+    end
+    subgraph R3[" "]
+        direction LR
+        e9["Automação"] --> e10["Novo estado do ecossistema"] --> e11["Repetição contínua"]
+    end
+    R1 --> R2
+    R2 --> R3
+    style R1 fill:none,stroke:none
+    style R2 fill:none,stroke:none
+    style R3 fill:none,stroke:none
 ```
 
 > **O ecossistema não possui um estado final fixo. Cada novo runtime, ferramenta, agente ou ambiente pode se tornar um novo componente da infraestrutura.**
@@ -568,6 +591,7 @@ A infraestrutura atual é apenas o estado presente de uma arquitetura que contin
 ```mermaid
 flowchart TB
     subgraph comp["Componentes"]
+        direction LR
         c1["Agents · Skills · MCP"]
         c2["Memory · Context · Graph"]
         c3["n8n · OpenClaw · Hermes"]
